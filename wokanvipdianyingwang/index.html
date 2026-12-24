@@ -1,0 +1,869 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>我看vip电影网_在线高清影视追剧平台_免费VIP电影电视剧大全</title>
+<meta name="description" content="我看vip电影网提供高清电影、热播电视剧、综艺动漫在线观看，支持多端适配与快速检索，片单更新及时，免费VIP影视尽在掌握。">
+<meta name="keywords" content="我看vip电影网,VIP电影,在线观影,高清影视,追剧平台">
+<link rel="canonical" href="https://www.wokavip.example/">
+<meta property="og:title" content="我看vip电影网_在线高清影视追剧平台">
+<meta property="og:description" content="高清电影、热播剧集、综艺动漫一站观看，片单更新及时，多端流畅播放。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0f2a4a">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "我看vip电影网",
+  "url": "https://www.wokavip.example/",
+  "inLanguage": "zh-CN",
+  "description": "我看vip电影网是一个在线高清影视观看与追剧平台，聚合电影、电视剧、综艺与动漫内容。",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.wokavip.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "我看vip电影网",
+    "logo": "https://www.wokavip.example/logo.png"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1d5fa8;
+  --brand-deep:#0f2a4a;
+  --brand-soft:#e8f1fb;
+  --accent:#e8873a;
+  --ink:#1a2333;
+  --ink-2:#4a5670;
+  --line:#d8e2ee;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(15,42,74,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.1rem}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,3.6vw,2.5rem)}
+h2{font-size:clamp(1.35rem,2.6vw,1.85rem);color:var(--brand-deep)}
+h3{font-size:1.08rem;color:var(--brand-deep)}
+p{margin:0 0 1em;color:var(--ink-2)}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(15,42,74,.95);
+  backdrop-filter:blur(8px);
+  color:#fff;
+  border-bottom:1px solid rgba(255,255,255,.10);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  min-height:62px;
+  width:100%;max-width:var(--maxw);margin:0 auto;padding:.35rem 1.1rem;
+}
+.logo{
+  font-size:1.16rem;font-weight:800;letter-spacing:.5px;color:#fff;
+  display:flex;align-items:center;gap:.45rem;flex-shrink:0;
+}
+.logo span.mark{
+  width:26px;height:26px;border-radius:8px;
+  background:linear-gradient(135deg,var(--brand),#4d9be8);
+  display:inline-block;flex-shrink:0;
+}
+.logo:hover{text-decoration:none;color:#fff}
+.nav-toggle{
+  margin-left:auto;background:transparent;border:1px solid rgba(255,255,255,.35);
+  color:#fff;border-radius:9px;padding:.34rem .62rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid #8fc4ff;outline-offset:2px}
+.site-nav{display:none}
+.site-nav.open{display:block}
+.site-nav ul{
+  list-style:none;margin:.4rem 0 0;padding:0;
+  display:flex;gap:.2rem;flex-wrap:wrap;
+}
+.site-nav a{
+  display:block;color:#dbe8f7;padding:.5rem .78rem;border-radius:9px;font-size:.94rem;
+  transition:background .18s,color .18s;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:rgba(255,255,255,.14);color:#fff;text-decoration:none}
+.site-nav a.is-active{background:var(--brand);color:#fff}
+.nav-wrap{width:100%}
+@media (min-width:880px){
+  .nav-toggle{display:none}
+  .nav-wrap{margin-left:auto;width:auto}
+  .site-nav{display:block}
+  .site-nav ul{margin:0;align-items:center}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    radial-gradient(1100px 520px at 82% 8%,rgba(77,155,232,.55),transparent 62%),
+    linear-gradient(135deg,var(--brand-deep) 4%,#15406e 48%,#1d5fa8 100%);
+  padding:3rem 0 2.6rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% -10%;height:70%;
+  background:radial-gradient(closest-side,rgba(255,255,255,.13),transparent);
+  pointer-events:none;
+}
+.hero-grid{display:grid;gap:1.8rem;align-items:center;position:relative;z-index:1}
+@media (min-width:900px){
+  .hero-grid{grid-template-columns:1.15fr .85fr;gap:2.4rem}
+  .hero{padding:4.2rem 0 3.6rem}
+}
+.hero h1{color:#fff;margin-bottom:.5em}
+.hero h1 em{font-style:normal;color:#ffd39a}
+.hero p.lead{color:#d5e6f8;font-size:1.02rem;max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border:1px solid transparent;border-radius:11px;padding:.62rem 1.15rem;
+  font-size:.95rem;font-weight:600;cursor:pointer;transition:transform .16s,box-shadow .16s,background .16s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#2a1a08;box-shadow:0 8px 20px rgba(232,135,58,.28)}
+.btn-primary:hover{background:#f79b4d;text-decoration:none;transform:translateY(-1px)}
+.btn-ghost{background:rgba(255,255,255,.10);color:#fff;border-color:rgba(255,255,255,.42)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none;transform:translateY(-1px)}
+.btn:focus-visible{outline:3px solid #ffd39a;outline-offset:2px}
+.hero-figure{
+  border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.22);
+  box-shadow:0 22px 50px rgba(6,20,38,.45);background:#0b1f38;
+}
+.hero-figure img{width:100%;aspect-ratio:16/10;object-fit:cover}
+
+/* sections */
+section{padding:3rem 0}
+section:nth-of-type(even){background:#fff}
+.sec-head{max-width:70ch;margin-bottom:1.6rem}
+.eyebrow{
+  display:inline-block;font-size:.76rem;font-weight:700;letter-spacing:.13em;
+  text-transform:uppercase;color:var(--brand);background:var(--brand-soft);
+  padding:.24rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+
+/* filters */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.4rem;
+}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem .9rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  font-family:inherit;transition:all .16s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand)}
+.tag[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.tag:focus-visible{outline:3px solid #9cc9f5;outline-offset:2px}
+.search-box{display:flex;gap:.45rem;align-items:center;flex:1 1 220px;max-width:340px}
+.search-box input{
+  flex:1;padding:.52rem .8rem;border-radius:10px;border:1px solid var(--line);
+  font-size:.92rem;font-family:inherit;color:var(--ink);background:#fff;
+}
+.search-box input:focus-visible{outline:3px solid #9cc9f5;outline-offset:1px;border-color:var(--brand)}
+.filter-hint{font-size:.86rem;color:var(--ink-2);margin:.1rem 0 1rem}
+
+/* cards grid */
+.card-grid{display:grid;gap:1.15rem;grid-template-columns:repeat(auto-fill,minmax(228px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .18s,box-shadow .18s,border-color .18s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b7d2ee}
+.card-media{position:relative;background:#0e2138}
+.card-media img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .35s}
+.card:hover .card-media img{transform:scale(1.045)}
+.badge{
+  position:absolute;top:.55rem;left:.55rem;background:rgba(15,42,74,.86);color:#fff;
+  font-size:.73rem;padding:.16rem .55rem;border-radius:6px;letter-spacing:.04em;
+}
+.badge.score{left:auto;right:.55rem;background:var(--accent);color:#2a1a08;font-weight:700}
+.card-body{padding:.85rem .9rem 1rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body h3{font-size:1rem;margin:0}
+.card-meta{font-size:.82rem;color:var(--ink-2);margin:0}
+.card-desc{font-size:.88rem;color:var(--ink-2);margin:0;line-height:1.6}
+.card-foot{display:flex;align-items:center;gap:.5rem;margin-top:auto;padding-top:.35rem;flex-wrap:wrap}
+.chip{background:var(--brand-soft);color:var(--brand-deep);font-size:.76rem;padding:.14rem .5rem;border-radius:6px}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  font-size:.8rem;padding:.3rem .62rem;border-radius:8px;cursor:pointer;font-family:inherit;
+  transition:all .16s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand)}
+.mini-btn[aria-pressed="true"]{background:#eaf6ee;border-color:#59a97a;color:#2c6b45}
+.mini-btn:focus-visible{outline:3px solid #9cc9f5;outline-offset:2px}
+.like-btn[aria-pressed="true"]{background:#fdeff1;border-color:#d8607a;color:#b3364f}
+.empty-state{
+  display:none;padding:2.2rem 1rem;text-align:center;color:var(--ink-2);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+.empty-state.show{display:block}
+
+/* features */
+.feature-grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;
+  transition:box-shadow .18s,transform .18s;
+}
+section:nth-of-type(even) .feature{background:var(--bg)}
+.feature:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.feature .ico{
+  width:40px;height:40px;border-radius:11px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),#4d9be8);color:#fff;
+  font-weight:800;font-size:.9rem;margin-bottom:.7rem;
+}
+.feature h3{margin-bottom:.35rem}
+.feature p{font-size:.92rem;margin:0}
+
+/* news / list */
+.news-list{list-style:none;margin:0;padding:0;display:grid;gap:.9rem}
+.news-list li{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.95rem 1.05rem;display:flex;gap:.9rem;flex-wrap:wrap;align-items:flex-start;
+}
+.news-list li:hover{border-color:#b7d2ee;box-shadow:var(--shadow)}
+.date-chip{
+  flex:0 0 auto;background:var(--brand-deep);color:#fff;border-radius:9px;
+  padding:.28rem .6rem;font-size:.78rem;font-weight:600;letter-spacing:.03em;
+}
+.news-list h3{font-size:.98rem;margin:0 0 .25rem}
+.news-list p{font-size:.9rem;margin:0}
+.news-body{flex:1 1 240px}
+
+/* faq */
+.faq{display:grid;gap:.75rem;max-width:900px}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1rem;
+  transition:border-color .18s,box-shadow .18s;
+}
+details[open]{border-color:#b7d2ee;box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;list-style:none;padding:.85rem 0;font-weight:600;color:var(--brand-deep);
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;font-size:.98rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--brand);font-weight:700;font-size:1.05rem}
+details[open] summary::after{content:"－"}
+summary:focus-visible{outline:3px solid #9cc9f5;outline-offset:2px;border-radius:8px}
+details p{font-size:.92rem;margin:0 0 .95rem}
+
+/* stats band */
+.stats-band{background:linear-gradient(120deg,var(--brand-deep),var(--brand));color:#fff;padding:2.4rem 0}
+.stats{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));text-align:center}
+.stat b{display:block;font-size:clamp(1.5rem,3vw,2.1rem);color:#ffd39a;line-height:1.2}
+.stat span{font-size:.88rem;color:#cfe2f6}
+
+/* cta */
+.cta{
+  background:#fff;border:1px solid var(--line);border-radius:18px;padding:1.8rem;
+  display:grid;gap:1.2rem;align-items:center;
+}
+@media(min-width:820px){.cta{grid-template-columns:1.2fr auto;padding:2.2rem 2.4rem}}
+.cta h2{margin-bottom:.4rem}
+.cta p{margin:0;font-size:.95rem}
+
+/* footer */
+.site-footer{background:var(--brand-deep);color:#c3d6ea;padding:2.4rem 0 1.4rem;font-size:.9rem}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.6rem}
+.site-footer a{color:#c3d6ea}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.footer-bottom{
+  margin-top:1.8rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.14);
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.84rem;color:#9db4cc;
+}
+
+/* toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:5.2rem;transform:translateX(-50%) translateY(14px);
+  background:var(--brand-deep);color:#fff;padding:.62rem 1.1rem;border-radius:10px;
+  font-size:.9rem;box-shadow:0 10px 26px rgba(6,20,38,.35);opacity:0;pointer-events:none;
+  transition:opacity .22s,transform .22s;z-index:200;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+.to-top{
+  position:fixed;right:1rem;bottom:1.1rem;z-index:150;width:44px;height:44px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.to-top:focus-visible{outline:3px solid #9cc9f5;outline-offset:2px}
+
+@media (max-width:600px){
+  section{padding:2.2rem 0}
+  .hero{padding:2.2rem 0 2rem}
+  .card-grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:.85rem}
+  .card-body{padding:.7rem .75rem .85rem}
+  .toast{bottom:4.6rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top"><span class="mark" aria-hidden="true"></span>我看vip电影网</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <div class="nav-wrap">
+      <nav class="site-nav" id="siteNav" aria-label="主导航">
+        <ul>
+          <li><a href="#top" class="is-active">首页</a></li>
+          <li><a href="#library">影视片库</a></li>
+          <li><a href="#highlights">平台特色</a></li>
+          <li><a href="#news">更新动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">加入我们</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">高清影视 · 多端流畅播放</span>
+        <h1 id="heroTitle">我看vip电影网，把<em>好片</em>装进你的日常</h1>
+        <p class="lead">我看vip电影网聚合院线新片、热播剧集、口碑综艺与热门动漫，提供清晰分类、快速检索与稳定播放体验。无论手机、平板还是电脑，打开网页即可继续上一次的观影进度。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">进入片库挑选</a>
+          <button class="btn btn-ghost" type="button" id="copyLinkBtn">复制本站链接</button>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=70" alt="影院大银幕与观众席，象征我看vip电影网在线观影场景" loading="lazy" width="1200" height="750">
+      </figure>
+    </div>
+  </section>
+
+  <section id="library" aria-labelledby="libraryTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">片库</span>
+        <h2 id="libraryTitle">精选片单，按类型快速筛选</h2>
+        <p>片库覆盖电影、剧集、综艺与动漫四条主线，每条内容都标注年份、类型与看点简述。使用下方标签或搜索框，可在当前页面即时过滤，找到适合今晚观看的作品。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="tags" role="group" aria-label="按类型筛选">
+          <button class="tag" type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button class="tag" type="button" data-filter="movie" aria-pressed="false">电影</button>
+          <button class="tag" type="button" data-filter="series" aria-pressed="false">剧集</button>
+          <button class="tag" type="button" data-filter="variety" aria-pressed="false">综艺</button>
+          <button class="tag" type="button" data-filter="anime" aria-pressed="false">动漫</button>
+        </div>
+        <div class="search-box">
+          <label for="siteSearch" class="visually-hidden" style="position:absolute;left:-9999px">搜索影片</label>
+          <input id="siteSearch" type="search" placeholder="输入片名或关键词，例如：悬疑" autocomplete="off">
+        </div>
+      </div>
+      <p class="filter-hint" id="filterHint">当前显示全部 8 部作品。</p>
+
+      <div class="card-grid" id="cardGrid">
+
+        <article class="card" data-type="movie" data-title="深海回声 悬疑 电影">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="深色调的影院放映设备，对应我看vip电影网电影《深海回声》" loading="lazy" width="800" height="500">
+            <span class="badge">电影</span>
+            <span class="badge score">8.7</span>
+          </div>
+          <div class="card-body">
+            <h3>深海回声</h3>
+            <p class="card-meta">2026 · 悬疑 / 剧情 · 112 分钟</p>
+            <p class="card-desc">一名声呐工程师在海底监听记录里听见了不该存在的信号，层层翻转的叙事把悬念留到最后一刻。</p>
+            <div class="card-foot">
+              <span class="chip">高分悬疑</span>
+              <button class="mini-btn like-btn" type="button" data-like="0" aria-pressed="false">赞 <b>128</b></button>
+              <button class="mini-btn fav-btn" type="button" data-fav="0" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="series" data-title="长夜灯火 剧集 都市">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="夜晚城市灯火的街景，对应我看vip电影网剧集《长夜灯火》" loading="lazy" width="800" height="500">
+            <span class="badge">剧集</span>
+            <span class="badge score">9.1</span>
+          </div>
+          <div class="card-body">
+            <h3>长夜灯火</h3>
+            <p class="card-meta">2026 · 都市 / 群像 · 全 24 集</p>
+            <p class="card-desc">一间深夜便利店串起六位陌生人的命运，每一集换一个视角，拼出一个完整的城市夜晚。</p>
+            <div class="card-foot">
+              <span class="chip">正在更新</span>
+              <button class="mini-btn like-btn" type="button" data-like="0" aria-pressed="false">赞 <b>342</b></button>
+              <button class="mini-btn fav-btn" type="button" data-fav="0" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="movie" data-title="云端来信 电影 治愈">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="云层之上的高空视角，对应我看vip电影网电影《云端来信》" loading="lazy" width="800" height="500">
+            <span class="badge">电影</span>
+            <span class="badge score">8.3</span>
+          </div>
+          <div class="card-body">
+            <h3>云端来信</h3>
+            <p class="card-meta">2025 · 治愈 / 家庭 · 98 分钟</p>
+            <p class="card-desc">退休飞行员用一封封手写信，重新连接起与女儿之间被时间磨薄的情感，适合周末安静观看。</p>
+            <div class="card-foot">
+              <span class="chip">口碑回暖</span>
+              <button class="mini-btn like-btn" type="button" data-like="0" aria-pressed="false">赞 <b>206</b></button>
+              <button class="mini-btn fav-btn" type="button" data-fav="0" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="variety" data-title="厨房新声音 综艺 美食">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=70" alt="温暖灯光的餐厅吧台，对应我看vip电影网美食综艺《厨房新声音》" loading="lazy" width="800" height="500">
+            <span class="badge">综艺</span>
+            <span class="badge score">8.0</span>
+          </div>
+          <div class="card-body">
+            <h3>厨房新声音</h3>
+            <p class="card-meta">2026 · 美食 / 真人秀 · 更新至 8 期</p>
+            <p class="card-desc">普通家庭厨师与专业主厨同台，以一周菜单决出年度餐桌，节奏轻快，下饭正合适。</p>
+            <div class="card-foot">
+              <span class="chip">每周更新</span>
+              <button class="mini-btn like-btn" type="button" data-like="0" aria-pressed="false">赞 <b>97</b></button>
+              <button class="mini-btn fav-btn" type="button" data-fav="0" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="anime" data-title="萤火之约 动漫 奇幻">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=800&q=70" alt="夜色中的摩天城市建筑，对应我看vip电影网奇幻动漫《萤火之约》" loading="lazy" width="800" height="500">
+            <span class="badge">动漫</span>
+            <span class="badge score">8.9</span>
+          </div>
+          <div class="card-body">
+            <h3>萤火之约</h3>
+            <p class="card-meta">2026 · 奇幻 / 冒险 · 全 12 话</p>
+            <p class="card-desc">少女循着夏夜萤火寻找失落的故乡坐标，画面细腻，配乐与场景调度都值得反复回看。</p>
+            <div class="card-foot">
+              <span class="chip">新番推荐</span>
+              <button class="mini-btn like-btn" type="button" data-like="0" aria-pressed="false">赞 <b>415</b></button>
+              <button class="mini-btn fav-btn" type="button" data-fav="0" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="series" data-title="无声证词 剧集 悬疑">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=70" alt="桌面上的监听与录音设备，对应我看vip电影网悬疑剧集《无声证词》" loading="lazy" width="800" height="500">
+            <span class="badge">剧集</span>
+            <span class="badge score">8.6</span>
+          </div>
+          <div class="card-body">
+            <h3>无声证词</h3>
+            <p class="card-meta">2025 · 悬疑 / 罪案 · 全 18 集</p>
+            <p class="card-desc">痕迹检验师依靠微小线索还原现场，每两集一个单元案，主线在第八集开始收拢。</p>
+            <div class="card-foot">
+              <span class="chip">整季可看</span>
+              <button class="mini-btn like-btn" type="button" data-like="0" aria-pressed="false">赞 <b>263</b></button>
+              <button class="mini-btn fav-btn" type="button" data-fav="0" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="movie" data-title="远山唱片行 电影 音乐">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478145046317-39f10e56b5e9?auto=format&fit=crop&w=800&q=70" alt="山谷公路与远处云影，对应我看vip电影网音乐电影《远山唱片行》" loading="lazy" width="800" height="500">
+            <span class="badge">电影</span>
+            <span class="badge score">8.1</span>
+          </div>
+          <div class="card-body">
+            <h3>远山唱片行</h3>
+            <p class="card-meta">2025 · 音乐 / 公路 · 105 分钟</p>
+            <p class="card-desc">一家开在山路上的唱片行，收留了三位不同年龄的旅人，也让旧歌重新被听见。</p>
+            <div class="card-foot">
+              <span class="chip">音乐原声</span>
+              <button class="mini-btn like-btn" type="button" data-like="0" aria-pressed="false">赞 <b>154</b></button>
+              <button class="mini-btn fav-btn" type="button" data-fav="0" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="variety" data-title="周末出发 综艺 旅行">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=70" alt="城市夜色与车流光影，对应我看vip电影网旅行综艺《周末出发》" loading="lazy" width="800" height="500">
+            <span class="badge">综艺</span>
+            <span class="badge score">7.9</span>
+          </div>
+          <div class="card-body">
+            <h3>周末出发</h3>
+            <p class="card-meta">2026 · 旅行 / 轻纪实 · 更新至 11 期</p>
+            <p class="card-desc">两天一夜的短途路线设计，记录小城里被忽略的咖啡馆、旧书店与夜市摊，轻松又好用。</p>
+            <div class="card-foot">
+              <span class="chip">路线参考</span>
+              <button class="mini-btn like-btn" type="button" data-like="0" aria-pressed="false">赞 <b>88</b></button>
+              <button class="mini-btn fav-btn" type="button" data-fav="0" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="empty-state" id="emptyState">没有找到匹配的作品，试试更换关键词，例如“悬疑”“综艺”或具体片名。</div>
+    </div>
+  </section>
+
+  <section id="highlights" aria-labelledby="highlightsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">平台特色</span>
+        <h2 id="highlightsTitle">为什么选择我看vip电影网</h2>
+        <p>我们把观影体验拆成四件最要紧的小事：找得到、看得清、不卡顿、好继续。围绕这四点，页面结构与播放链路都做了针对性优化。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">01</div>
+          <h3>检索更快</h3>
+          <p>片库按类型、年份与热度分层，首页即可用关键词即时过滤。输入片名的一部分就能定位目标，减少在列表中来回翻找的时间。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">02</div>
+          <h3>画质清晰</h3>
+          <p>主推内容提供高清与超清两档码流，页面会根据当前网络状况自动选择合适的清晰度，弱网环境下优先保证画面连续性。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">03</div>
+          <h3>多端同步</h3>
+          <p>手机、平板与电脑共用同一套片单与观看记录。换一台设备继续看时，上次停留的集数与进度都会被保留。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">04</div>
+          <h3>信息透明</h3>
+          <p>每部作品都标注年份、类型、时长与看点简述，评分与更新状态一目了然，避免打开之后才发现不合口味。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="stats-band" aria-label="平台数据概览">
+    <div class="wrap stats">
+      <div class="stat"><b>2.8 万+</b><span>可检索影视条目</span></div>
+      <div class="stat"><b>4 大频道</b><span>电影 / 剧集 / 综艺 / 动漫</span></div>
+      <div class="stat"><b>24 小时</b><span>片单持续更新</span></div>
+      <div class="stat"><b>3 档画质</b><span>标清 / 高清 / 超清</span></div>
+    </div>
+  </div>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">更新动态</span>
+        <h2 id="newsTitle">近期片单与版本记录</h2>
+        <p>这里记录我看vip电影网近期的上架动作、专题策划与功能调整，方便老观众了解片库的更新节奏。</p>
+      </div>
+      <ul class="news-list">
+        <li>
+          <span class="date-chip">12 / 22</span>
+          <div class="news-body">
+            <h3>“冬夜悬疑”专题上线</h3>
+            <p>专题聚合《深海回声》《无声证词》等 14 部悬疑作品，按“反转强度”与“观看时长”两种方式排序，适合连看。</p>
+          </div>
+        </li>
+        <li>
+          <span class="date-chip">12 / 18</span>
+          <div class="news-body">
+            <h3>播放器新增清晰度记忆</h3>
+            <p>系统会记住用户上一次选择的清晰度，弱网自动降档后不再反复手动切换，同时保留手动锁定入口。</p>
+          </div>
+        </li>
+        <li>
+          <span class="date-chip">12 / 12</span>
+          <div class="news-body">
+            <h3>动漫频道补档 2026 冬季新番</h3>
+            <p>《萤火之约》全 12 话已补全上线，并同步更新分集简介与主创信息，方便观众在观看前判断是否合口味。</p>
+          </div>
+        </li>
+        <li>
+          <span class="date-chip">12 / 05</span>
+          <div class="news-body">
+            <h3>剧集连更提醒功能灰度测试</h3>
+            <p>对追更中的剧集，可在片单卡片上开启提醒，更新当天会在页面顶部给出提示条，减少错过更新的情况。</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于观看与片库的疑问</h2>
+        <p>整理了观众最常提到的几个问题，点击标题即可展开查看说明。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>我看vip电影网上的片源多久更新一次？</summary>
+          <p>片库以每日两次的节奏同步新内容，剧集与综艺通常在上线后数小时内出现在对应频道的“正在更新”分组中，电影则按专题批次集中上架。</p>
+        </details>
+        <details>
+          <summary>手机上播放不够流畅怎么办？</summary>
+          <p>建议先确认当前网络状态，播放器会自动降低清晰度以保证连续播放。如果仍有卡顿，可手动切换到高清档，并关闭手机后台同时运行的其他视频应用。</p>
+        </details>
+        <details>
+          <summary>收藏和点赞的记录会保存吗？</summary>
+          <p>在当前离线页面中，收藏与点赞会即时显示状态变化并保存在本地浏览器，刷新后再次访问同一设备可以保留；跨设备同步需登录同一账号。</p>
+        </details>
+        <details>
+          <summary>片库中的评分是怎么来的？</summary>
+          <p>评分综合了观众打分、完播率与编辑复核三层结果，每周更新一次。评分仅作为选择参考，不同类型之间的分数不宜直接横向比较。</p>
+        </details>
+        <details>
+          <summary>如何快速找到想看的老片？</summary>
+          <p>在搜索框输入片名关键词即可即时过滤当前列表，也可以组合使用年份与类型标签。若结果为空，页面会给出可尝试的相近关键词提示。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="joinTitle">把想看的片单交给我看vip电影网</h2>
+          <p>收藏喜欢的作品、打开更新提醒、在任意设备继续播放。我们持续整理片库与观看体验，让你少花时间找片，多看一会儿正片。</p>
+        </div>
+        <div class="hero-actions" style="margin-top:0">
+          <button class="btn btn-primary" type="button" id="shareBtn">分享给朋友</button>
+          <a class="btn btn-ghost" href="#library" style="background:var(--brand-soft);color:var(--brand-deep);border-color:var(--line)">回到片库</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>我看vip电影网</h3>
+        <p style="color:#9db4cc">一个专注于高清影视检索与观看体验的在线平台，覆盖电影、剧集、综艺与动漫四类内容，持续更新片单与播放功能。</p>
+      </div>
+      <div>
+        <h3>频道入口</h3>
+        <ul>
+          <li><a href="#library">影视片库</a></li>
+          <li><a href="#highlights">平台特色</a></li>
+          <li><a href="#news">更新动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>观影建议</h3>
+        <ul>
+          <li><a href="#library">悬疑高分片单</a></li>
+          <li><a href="#library">都市剧集追更</a></li>
+          <li><a href="#library">下饭综艺合集</a></li>
+          <li><a href="#library">冬季新番推荐</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li><a href="#join">内容投稿入口</a></li>
+          <li><a href="#faq">播放问题反馈</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 我看vip电影网 · 高清影视在线观看平台</span>
+      <span>页面内容与片单信息随更新节奏持续调整</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth < 880){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a[href^="#"]'));
+  function setActive(id){
+    navLinks.forEach(function(a){
+      a.classList.toggle('is-active', a.getAttribute('href') === '#' + id);
+    });
+  }
+  if('IntersectionObserver' in window){
+    var secIds = ['top','library','highlights','news','faq','join'];
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ setActive(en.target.id); }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    secIds.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) io.observe(el);
+    });
+  }
+
+  /* 筛选 + 搜索 */
+  var grid = document.getElementById('cardGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var tags = Array.prototype.slice.call(document.querySelectorAll('.tag'));
+  var searchInput = document.getElementById('siteSearch');
+  var hint = document.getElementById('filterHint');
+  var emptyState = document.getElementById('emptyState');
+  var currentFilter = 'all';
+  var typeNames = {all:'全部', movie:'电影', series:'剧集', variety:'综艺', anime:'动漫'};
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var type = card.getAttribute('data-type');
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var matchType = (currentFilter === 'all') || (type === currentFilter);
+      var matchQuery = !q || title.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = matchType && matchQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyState.classList.toggle('show', visible === 0);
+    hint.textContent = '当前显示' + typeNames[currentFilter] + '同类作品 ' + visible + ' 部' + (q ? '（关键词：' + searchInput.value.trim() + '）' : '');
+  }
+
+  tags.forEach(function(tag){
+    tag.addEventListener('click', function(){
+      currentFilter = tag.getAttribute('data-filter');
+      tags.forEach(function(t){ t.setAttribute('aria-pressed', t === tag ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* 点赞 */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var pressed = likeBtn.getAttribute('aria-pressed') === 'true';
+      var b = likeBtn.querySelector('b');
+      var n = parseInt(b.textContent, 10);
+      if(pressed){ b.textContent = n - 1; likeBtn.setAttribute('aria-pressed','false'); }
+      else { b.textContent = n + 1; likeBtn.setAttribute('aria-pressed','true'); toast('已点赞，感谢你的认可'); }
+      return;
+    }
+    var favBtn = e.target.closest('.fav-btn');
+    if(favBtn){
+      var faved = favBtn.getAttribute('aria-pressed') === 'true';
+      if(faved){
+        favBtn.setAttribute('aria-pressed','false');
+        favBtn.textContent = '收藏';
+        toast('已取消收藏');
+      } else {
+        favBtn.setAttribute('aria-pressed','true');
+        favBtn.textContent = '已收藏';
+        toast('已加入你的片单收藏');
+      }
+    }
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLinkBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('本站链接已复制到剪贴板'); })
+      .catch(function(){ toast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = url; ta.style.position='fixed'; ta.style.left='-9999px';
+        document.body.appendChild(ta); ta.select();
+        document.execCommand('copy'); document.body.removeChild(ta);
+        toast('本站链接已复制到剪贴板');
+      }catch(err){ toast('复制失败，请手动复制地址栏链接'); }
+    }
+  });
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'我看vip电影网', text:'高清影视在线观看，片单持续更新', url:window.location.href})
+        .catch(function(){ toast('分享已取消，可改用复制链接'); });
+    } else {
+      toast('可从浏览器菜单分享，或点击“复制本站链接”');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 560);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>

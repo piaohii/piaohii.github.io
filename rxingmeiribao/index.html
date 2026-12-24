@@ -1,0 +1,658 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>R星每日爆料_游戏资讯速递_R星游戏动态观察</title>
+<meta name="description" content="R星每日爆料每日整理R星游戏相关动态、爆料与玩家讨论，覆盖新作消息、MOD更新、社区热点与版本观察，为玩家提供及时资讯。">
+<meta name="keywords" content="R星每日爆料,R星游戏资讯,R星动态,R星爆料">
+<link rel="canonical" href="https://rstar-daily.example.com/">
+<meta property="og:title" content="R星每日爆料_游戏资讯速递_R星游戏动态观察">
+<meta property="og:description" content="每日整理R星游戏相关动态、爆料与玩家讨论，覆盖新作消息、MOD更新、社区热点与版本观察。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"R星每日爆料",
+  "url":"https://rstar-daily.example.com/",
+  "description":"R星每日爆料每日整理R星游戏相关动态、爆料与玩家讨论。",
+  "inLanguage":"zh-CN",
+  "publisher":{"@type":"Organization","name":"R星每日爆料"}
+}
+</script>
+<style>
+:root{
+  --brand:#1f4bd8;
+  --brand-dark:#12307f;
+  --brand-soft:#e8eeff;
+  --accent:#ff6a3d;
+  --ink:#141a26;
+  --ink-2:#3b4658;
+  --line:#dfe5f0;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(20,26,38,.08);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-size:1rem;
+  line-height:1.75;
+  color:var(--ink);
+  background:var(--bg);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+p{margin:0 0 1em}
+.wrap{width:min(var(--max),92%);margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  font-weight:800;font-size:1.25rem;letter-spacing:.5px;
+  color:var(--brand-dark);
+  white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .7rem;font-size:1rem;cursor:pointer;
+  color:var(--ink);
+}
+.nav-links{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav-links a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.95rem;color:var(--ink-2);transition:.2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);outline:none}
+.nav-links a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  background:linear-gradient(140deg,#122a6b 0%,#1f4bd8 55%,#3f74f2 100%);
+  color:#fff;padding:3.6rem 0 3.2rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-10%;top:-30%;
+  width:52vw;height:52vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,106,61,.35),transparent 62%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.7rem);margin-bottom:.5em}
+.hero h1 em{font-style:normal;color:#ffd0bf}
+.hero-lead{font-size:1.02rem;color:#dbe4ff;max-width:46ch;margin-bottom:1.4rem}
+.hero-meta{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.6rem}
+.hero-meta div strong{display:block;font-size:1.5rem;color:#ffd0bf}
+.hero-meta div span{font-size:.85rem;color:#c3d1ff}
+.hero-visual{border-radius:var(--radius);overflow:hidden;box-shadow:0 22px 48px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.22)}
+.hero-visual img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.btns{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;
+  font-weight:600;font-size:.95rem;cursor:pointer;border:1px solid transparent;
+  transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(255,106,61,.4)}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+
+/* sections */
+section{padding:3.4rem 0}
+.sec-head{margin-bottom:1.8rem}
+.sec-head .eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;
+  color:var(--brand);font-weight:700;margin-bottom:.5rem;
+}
+.sec-head h2{font-size:clamp(1.35rem,3vw,1.85rem)}
+.sec-head p{color:var(--ink-2);max-width:64ch}
+
+/* filter */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.4rem 1rem;font-size:.9rem;cursor:pointer;color:var(--ink-2);
+  transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-tip{display:none;color:var(--ink-2);padding:1rem 0}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.3rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:var(--shadow);
+  display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 38px rgba(20,26,38,.16)}
+.card-img{aspect-ratio:16/10;overflow:hidden;background:#eef2fb}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .card-img img{transform:scale(1.05)}
+.card-body{padding:1.1rem 1.15rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.tag{
+  display:inline-block;font-size:.74rem;padding:.15rem .6rem;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:600;margin-bottom:.6rem;
+  align-self:flex-start;
+}
+.card h3{font-size:1.05rem;margin-bottom:.5em}
+.card p{font-size:.9rem;color:var(--ink-2);margin-bottom:1em;flex:1}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-size:.85rem;color:var(--ink-2)}
+.actions{display:flex;gap:.4rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.28rem .7rem;font-size:.8rem;cursor:pointer;color:var(--ink-2);
+  font-family:inherit;transition:.2s;white-space:nowrap;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.icon-btn.liked{background:#ffece4;border-color:#ffb799;color:#c23f12}
+.icon-btn.saved{background:var(--brand-soft);border-color:#9db4f5;color:var(--brand-dark)}
+
+/* news list */
+.news-layout{display:grid;grid-template-columns:2fr 1fr;gap:1.8rem;align-items:start}
+.news-list{display:flex;flex-direction:column;gap:1rem}
+.news-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;display:flex;gap:1rem;align-items:flex-start;
+}
+.news-item time{font-size:.8rem;color:var(--brand);font-weight:700;white-space:nowrap;padding-top:.25rem}
+.news-item h3{font-size:1rem;margin-bottom:.3em}
+.news-item p{font-size:.88rem;color:var(--ink-2);margin:0}
+.side-box{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);
+}
+.side-box h3{font-size:1rem}
+.side-box ul{list-style:none;margin:0;padding:0}
+.side-box li{padding:.55rem 0;border-bottom:1px dashed var(--line);font-size:.9rem;color:var(--ink-2)}
+.side-box li:last-child{border-bottom:none}
+
+/* faq */
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:.9rem 1.1rem;margin-bottom:.7rem;
+}
+.faq summary{cursor:pointer;font-weight:600;font-size:.98rem;color:var(--ink)}
+.faq summary::marker{color:var(--brand)}
+.faq details[open]{border-color:#b9c8f6;box-shadow:var(--shadow)}
+.faq p{font-size:.9rem;color:var(--ink-2);margin:.7rem 0 0}
+
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:.9rem}
+.gallery figure{margin:0;border-radius:12px;overflow:hidden;position:relative;background:#e9eefb}
+.gallery img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.gallery figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:.6rem .8rem;font-size:.8rem;color:#fff;
+  background:linear-gradient(to top,rgba(10,16,30,.85),transparent);
+}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,120%);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;z-index:99;opacity:0;transition:.35s;pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0);opacity:1}
+
+/* footer */
+.site-footer{background:#101828;color:#aab4c8;padding:3rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.45rem;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.copyright{margin-top:2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.12);font-size:.82rem;text-align:center}
+
+/* back to top */
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(31,75,216,.4);opacity:0;pointer-events:none;transition:.3s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-dark)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero::after{display:none}
+  .news-layout{grid-template-columns:1fr}
+  .gallery{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;gap:0;background:#fff;
+    border-bottom:1px solid var(--line);padding:.4rem .8rem;
+    display:none;box-shadow:0 12px 24px rgba(20,26,38,.1);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{border-radius:8px;padding:.7rem .9rem}
+  .hero{padding:2.6rem 0 2.2rem}
+  .hero-meta{gap:1.1rem}
+  .footer-grid{grid-template-columns:1fr}
+  .cards{grid-template-columns:1fr}
+  .news-item{flex-direction:column;gap:.4rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo">R星每日<span>爆料</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#dynamic" class="active">每日动态</a></li>
+        <li><a href="#watch">版本观察</a></li>
+        <li><a href="#gallery">画面速览</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#about">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle">R星每日爆料：把每天的<em>游戏动态</em>讲清楚</h1>
+        <p class="hero-lead">这里是面向普通玩家的资讯观察站。我们每天整理与R星游戏有关的消息、社区讨论与版本变化，区分已确认内容和传闻，用短句和条目把重点说明白，方便你三五分钟看完当天要点。</p>
+        <div class="btns">
+          <a class="btn btn-primary" href="#dynamic">查看今日动态</a>
+          <a class="btn btn-ghost" href="#watch">了解版本观察</a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>12</strong><span>每日更新条目</span></div>
+          <div><strong>6</strong><span>覆盖的游戏系列</span></div>
+          <div><strong>7×24</strong><span>社区线索收集</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1200&q=70" alt="玩家在城市夜景中体验R星游戏场景的屏幕画面" loading="lazy" width="1200" height="825">
+      </div>
+    </div>
+  </section>
+
+  <section id="dynamic" aria-labelledby="dynamicTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">DAILY FEED</span>
+        <h2 id="dynamicTitle">今日R星每日爆料精选</h2>
+        <p>下面的条目按类别整理，你可以用标签筛选自己想看的内容。每条都标注了来源性质和大致时间，帮助判断信息的可靠程度。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="内容标签筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="新作" aria-pressed="false">新作消息</button>
+        <button class="chip" data-filter="更新" aria-pressed="false">版本更新</button>
+        <button class="chip" data-filter="社区" aria-pressed="false">社区热点</button>
+        <button class="chip" data-filter="模组" aria-pressed="false">模组工具</button>
+      </div>
+
+      <div class="cards" id="cardList">
+        <article class="card" data-tag="新作">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=800&q=70" alt="现代开放世界游戏宣传画面中模糊的城市灯火" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">新作</span>
+            <h3>开放世界新作宣传节奏再度被讨论</h3>
+            <p>社区把最近几处零散的官方措辞放在一起比对，认为宣传节奏可能在后半年加密，但目前仍缺少时间表。</p>
+            <div class="card-foot">
+              <span>12-24</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-count="128">♥ 128</button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="更新">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=800&q=70" alt="旧式游戏机与手柄特写，象征经典作品更新回顾" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">更新</span>
+            <h3>线上模式冬季活动条目整理</h3>
+            <p>冬季活动通常包含奖励倍率、限时载具与任务轮换三部分，本次改动重点放在任务轮换和仓库收益上。</p>
+            <div class="card-foot">
+              <span>12-23</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-count="96">♥ 96</button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="社区">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1542751110-97427bbecf20?auto=format&fit=crop&w=800&q=70" alt="玩家在沙发上使用手柄进行游戏讨论的场景" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">社区</span>
+            <h3>玩家自制的剧情解读长文获广泛转发</h3>
+            <p>这篇长文用地图标记和台词对照重构了一条支线线索，评论区补充了大量未被注意到的细节。</p>
+            <div class="card-foot">
+              <span>12-23</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-count="74">♥ 74</button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="模组">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=800&q=70" alt="双显示器工作台上的游戏与调试工具界面" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">模组</span>
+            <h3>画面增强工具更新至新版本</h3>
+            <p>本次主要调整光照预计算和夜间反光参数，减少了部分场景的过曝，同时补充了低配显卡的预设方案。</p>
+            <div class="card-foot">
+              <span>12-22</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-count="63">♥ 63</button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="更新">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="夜间公路与车灯长曝光，呼应线上模式驾驶任务" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">更新</span>
+            <h3>载具平衡调整进入社区测试阶段</h3>
+            <p>改动集中在加速曲线与碰撞判定，玩家反馈显示部分旧载具的竞争力有所回升，但越野路段仍存在争议。</p>
+            <div class="card-foot">
+              <span>12-22</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-count="58">♥ 58</button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="新作">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=800&q=70" alt="游客手持地图观察路线，呼应开放世界地图设计" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">新作</span>
+            <h3>地图设计访谈片段引发地形讨论</h3>
+            <p>一段旧访谈被重新翻出，其中提到“让距离感成为玩法”，玩家据此推测新作将强化长途出行体验。</p>
+            <div class="card-foot">
+              <span>12-21</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-count="91">♥ 91</button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">当前筛选条件下暂无条目，试试切换到“全部”。</p>
+    </div>
+  </section>
+
+  <section id="watch" aria-labelledby="watchTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">VERSION WATCH</span>
+        <h2 id="watchTitle">版本与节奏观察：R星每日爆料里的长期线索</h2>
+        <p>单条消息容易过时，长期观察更有价值。我们按四个方向持续记录，方便你回看某条传闻最终走向何方。</p>
+      </div>
+      <div class="news-layout">
+        <div class="news-list">
+          <article class="news-item">
+            <time datetime="2026-12-24">12-24</time>
+            <div>
+              <h3>上新节奏：短周期活动的稳定性提升</h3>
+              <p>近三个月的限时活动间隔趋于规律，这通常意味着内容管线进入稳定状态。对玩家来说，比较实际的好处是可以提前安排时间，不必临时赶进度。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-12-20">12-20</time>
+            <div>
+              <h3>技术侧：次世代版本加载速度对比</h3>
+              <p>多个平台的自媒体做了加载时长实测，差距主要集中在进入线上模式和切换任务场景两个环节。测试样本量仍然偏小，结论仅供参考。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-12-18">12-18</time>
+            <div>
+              <h3>社区生态：长线玩家流失与新血补充</h3>
+              <p>老玩家关注内容深度，新玩家更在意入门体验，这两方面的诉求差异是当前社区讨论的主旋律，也影响了版本更新的取舍方向。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-12-15">12-15</time>
+            <div>
+              <h3>模组圈：工具链逐渐标准化</h3>
+              <p>更多开发者开始统一安装方式与配置文件格式，这对普通玩家意味着更少的手动步骤，也降低了版本升级后模组失效的概率。</p>
+            </div>
+          </article>
+        </div>
+        <aside class="side-box" aria-label="爆料核实清单">
+          <h3>我们如何判断一条爆料</h3>
+          <ul>
+            <li>① 是否来自官方渠道或可追溯的公开记录</li>
+            <li>② 是否有多个独立来源相互印证</li>
+            <li>③ 时间线与既有信息是否存在冲突</li>
+            <li>④ 是否带有明显的推测性措辞</li>
+            <li>⑤ 后续是否有澄清或更正</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" aria-labelledby="galleryTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">VISUAL GALLERY</span>
+        <h2 id="galleryTitle">画面速览：日常爆料里的场景关键词</h2>
+        <p>下面四张图对应我们最常写到的四种场景氛围，与R星每日爆料中的内容方向保持一致。</p>
+      </div>
+      <div class="gallery">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1542282088-fe8426682b8f?auto=format&fit=crop&w=700&q=70" alt="黄昏时分的城市天际线，对应开放世界都市题材" loading="lazy">
+          <figcaption>都市夜景与任务节奏</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1511882150382-421056c89033?auto=format&fit=crop&w=700&q=70" alt="玩家握持手柄的第一视角，对应线上模式体验反馈" loading="lazy">
+          <figcaption>线上模式的日常体验</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=700&q=70" alt="屏幕光线映照下的游戏画面，对应画质预设讨论" loading="lazy">
+          <figcaption>画质预设与性能取舍</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1500673922987-e212871fec22?auto=format&fit=crop&w=700&q=70" alt="夜间林间道路与路灯光带，对应越野驾驶任务场景" loading="lazy">
+          <figcaption>长途驾驶与地形设计</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于R星每日爆料的常见疑问</h2>
+        <p>点击问题展开查看说明，内容会随站点更新同步调整。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>这里的爆料会全部准确吗？</summary>
+          <p>不会。R星每日爆料同时收录已确认消息与社区传闻，并在条目中标注性质。涉及未公布内容时，我们会尽量写明依据，提醒读者自行判断，不要把推测当作事实。</p>
+        </details>
+        <details>
+          <summary>更新频率是怎样的？</summary>
+          <p>通常每个工作日整理一批条目，周末视消息量酌情补充。遇到重要节点，会增加专题观察页，把零散信息串成时间线。</p>
+        </details>
+        <details>
+          <summary>可以提交自己发现的线索吗？</summary>
+          <p>可以。邮件或站内留言都可以，附上来源链接与截图会更容易核实。我们会先做基本交叉比对，再决定是否收录。</p>
+        </details>
+        <details>
+          <summary>为什么有些条目只写时间不写具体日期？</summary>
+          <p>部分社区消息的发布时间难以精确确认，我们只保留能核实到的时间范围，避免给出看似准确却无法验证的日期。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">ABOUT</span>
+        <h2 id="aboutTitle">关于这个站点</h2>
+        <p>我们的目标很朴素：把每天关于R星游戏的消息整理成可读的短条目，让普通玩家不必在海量讨论里自己筛选。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="card-body">
+            <h3>信息来源</h3>
+            <p>官方公告、发行方发布内容、公开访谈、社区讨论与玩家实测记录构成主要来源。转载他人内容时会保留原出处指向。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>编辑原则</h3>
+            <p>先写清楚事实，再写推测。推测部分使用明显的区分性表述，避免给读者造成误解，也不对未公布内容下结论。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>读者反馈</h3>
+            <p>发现表述错误可以随时留言，我们会在核实后更正并保留修改说明。你的反馈是这套观察记录能长期运转的基础。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h4>R星每日爆料</h4>
+      <p>每日整理R星游戏相关动态、社区热点与版本观察，用尽量短的篇幅说明每天的要点，方便玩家快速掌握信息。</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="#dynamic">今日动态</a></li>
+        <li><a href="#watch">版本观察</a></li>
+        <li><a href="#gallery">画面速览</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>联系与声明</h4>
+      <ul>
+        <li>投稿线索：daily@rstar-daily.example.com</li>
+        <li>更正反馈：fix@rstar-daily.example.com</li>
+        <li>本站为玩家观察类站点，内容仅供参考</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap copyright">
+    <p>© 2026 R星每日爆料 · 所有内容以公开信息来源为基础整理，未经许可请勿转载</p>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toggle=document.getElementById('navToggle');
+  var links=document.getElementById('navLinks');
+  toggle.addEventListener('click',function(){
+    var open=links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  links.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){links.classList.remove('open');toggle.setAttribute('aria-expanded','false');toggle.textContent='☰ 菜单';}
+  });
+
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#cardList .card');
+  var emptyTip=document.getElementById('emptyTip');
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      c.setAttribute('aria-pressed','true');
+      var f=c.dataset.filter,shown=0;
+      cards.forEach(function(card){
+        var ok=(f==='all'||card.dataset.tag===f);
+        card.style.display=ok?'':'none';
+        if(ok)shown++;
+      });
+      emptyTip.style.display=shown?'none':'block';
+    });
+  });
+
+  document.querySelectorAll('.like-btn').forEach(function(b){
+    b.addEventListener('click',function(){
+      var n=parseInt(b.dataset.count,10);
+      if(b.classList.contains('liked')){n--;b.classList.remove('liked');}
+      else{n++;b.classList.add('liked');}
+      b.dataset.count=n;b.textContent='♥ '+n;
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(b){
+    b.addEventListener('click',function(){
+      var on=b.classList.toggle('saved');
+      b.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏列表':'已取消收藏');
+    });
+  });
+
+  var navAnchors=document.querySelectorAll('.nav-links a');
+  navAnchors.forEach(function(a){
+    a.addEventListener('click',function(){
+      navAnchors.forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  var toast=document.getElementById('toast'),tid;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(tid);tid=setTimeout(function(){toast.classList.remove('show');},1800);
+  }
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
